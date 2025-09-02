@@ -122,3 +122,8 @@ flutter pub get
 ```bash
 flutter run --dart-define=OPENAI_API_KEY=<your_api_key_here>
 ```
+
+----
+## NOTE: Configure OpenAI API Key
+This app uses the OpenAI API for chatbot responses.
+You need to provide your own API key.
